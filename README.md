@@ -7,9 +7,9 @@ FITSTAR is a mobile-first food, fitness and progress tracker built around Indian
 | Platform | How to start |
 | --- | --- |
 | Web | [Open FITSTAR in your browser](https://fitstar-poornareddyy.cubicbroth32.chatgpt.site/) |
-| Android 8.0 or newer | [Download FITSTAR.apk](https://github.com/poornareddyy/Fitstar/releases/latest/download/FITSTAR.apk) |
+| Android 8.0 or newer | [Download FITSTAR.apk](https://github.com/poornareddyy/Fitstar/raw/main/downloads/FITSTAR.apk) |
 
-On Android, download the APK from GitHub Releases and open it from Downloads. If Android prompts for permission to install from that source, review the prompt and allow the installation. Open **FITSTAR** and create your profile. The installable release is distributed through GitHub Releases. The app and catalogue are bundled for offline use.
+On Android, download the APK from the link above and open it from Downloads. If Android prompts for permission to install from that source, review the prompt and allow the installation. Open **FITSTAR** and create your profile. The app and catalogue are bundled for offline use.
 
 The public web and Android builds save profiles, meals and progress on the device. Browser and Android diaries are separate. Clearing browser data or uninstalling the Android app can erase the corresponding diary. An optional Supabase deployment can enable accounts and sync for a self-hosted web instance.
 
@@ -62,4 +62,4 @@ Development runs at `http://localhost:3000`. The production build creates a stat
 - [Developer guide and Supabase setup](docs/development.md)
 - [Build and sign the Android APK](android/README.md)
 - [Food data sources and licensing](data/FOOD-SOURCES.md)
-- [GitHub releases and checksums](https://github.com/poornareddyy/Fitstar/releases)
+- [Android release files and SHA-256 checksum](downloads/)
