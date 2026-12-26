@@ -13,7 +13,7 @@ npm ci
 npm run dev
 ```
 
-Visit http://localhost:3000. For a production build use `npm run build` followed by `npm start`. Use HTTPS when hosting away from localhost.
+Visit http://localhost:3000. Run `npm run build` to generate the static site in `out/`. Use `python3 -m http.server 3000 --directory out` to test that build locally. Use HTTPS when hosting away from localhost.
 
 FITSTAR opens profile setup on your first visit. Enter your body metrics and goals, review your plan, then select **Save plan** to open your dashboard with an empty food diary. If an earlier version saved a sample profile in your browser, the new setup screen opens automatically. Local data stays in this browser’s local storage, which is accessible to anyone sharing that browser profile. Clearing site data erases it. Day boundaries and date selectors use India Standard Time.
 
@@ -42,7 +42,7 @@ The local verification suite uses PostgreSQL through PGlite with test roles and 
 
 The browser loads [23,474 additional food references](../public/catalog.json) separately from the app bundle. The total is 23,611 records. [Data sources and methodology](../data/FOOD-SOURCES.md) cover the 978 Indian recipes and the USDA, Australian and UK composition tables. The Food Explorer supports source, diet, category and nutrient coverage filters, search with Hindi and English terms, and comparison per 100 g. The meal logger starts with your diet preference. Clear filters to include entries with unverified ingredients.
 
-[The 137 starter foods](../data/foods.json) are illustrative estimates for common ingredients and prepared foods. This is an independent catalogue. The supplied archive exceeded the workspace transfer limit and its contents could not be inspected. The starter values have no IFCT certification. Food photos are illustrations. Recipe nutrition, household volumes and serving weights vary. Verify data sources, preparation state, nutrients, serving weights and usage rights before public or clinical use.
+[The 137 starter foods](../data/foods.json) are illustrative estimates for common ingredients and prepared foods. This is an independent catalogue. The starter values have no IFCT certification. Food photos are illustrations. Recipe nutrition, household volumes and serving weights vary. Verify data sources, preparation state, nutrients, serving weights and usage rights before public or clinical use.
 
 Every JSON row uses a stable lowercase ID, display name, category, diet type, aliases, source, nutrient values per 100 g, serving weights in grams and a default unit. The canonical format is shown in [foods.json](../data/foods.json). Fields use the following units.
 
@@ -90,7 +90,7 @@ Protein completion begins at 95% of target. Calorie completion is within 100 kca
 ```sh
 npm test
 npm run build
-npm start
+python3 -m http.server 3000 --directory out
 # In a separate terminal with the server running
 npm run browser
 ```

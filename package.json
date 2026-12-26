@@ -6,7 +6,6 @@
     "test": "tsx --test tests/*.test.ts",
     "dev": "next dev",
     "build": "next build --webpack",
-    "start": "next start",
     "seed": "node scripts/import.mjs && node scripts/import.mjs public/catalog.json supabase/catalog.sql",
     "browser": "node tests/browser.mjs",
     "format": "prettier --write app components lib scripts tests next.config.ts tsconfig.json"
