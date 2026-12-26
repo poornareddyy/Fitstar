@@ -1,0 +1,15 @@
+node_modules
+.next
+*.tsbuildinfo
+.env*
+!.env.example
+next-env.d.ts
+.food-sources/
+
+out/
+.openai/
+*.apk
+*.p12
+*.jks
+android/.build.*/
+*.idsig
